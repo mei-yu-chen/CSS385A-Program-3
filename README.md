@@ -1,5 +1,6 @@
 # CSS385A-Program-3
 Demo Video link: https://drive.google.com/drive/folders/17aC6He-KyyXzbU1I7R52VFAs-G30FENO?usp=sharing
+"S" to save, "L" to Load;
 
 3 storage mechanisms: 
 1.PlayerPrefs
